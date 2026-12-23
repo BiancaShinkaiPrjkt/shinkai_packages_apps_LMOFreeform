@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.libremobileos.sidebar"
+    android:sharedUserId="android.uid.system">
+
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="com.libremobileos.permission.START_FREEFORM" />
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.ACCESS_HIDDEN_PROFILES"/>
+    <uses-permission android:name="android.permission.GET_TASKS" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <uses-permission android:name="android.permission.MANAGE_GAME_MODE" />
+
+    <application
+        android:name=".app.SidebarApplication"
+        android:persistent="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".ui.sidebar.SidebarSettingsActivity"
+            android:exported="true"
+            android:label="@string/sidebar_label"
+            android:theme="@style/Theme.SidebarSettings">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.apps" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/sidebar_summary" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+        </activity>
+
+        <activity
+            android:name=".ui.all_app.AllAppActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.SidebarSettings"/>
+
+        <activity
+            android:name=".ui.sidebar.SidebarPerAppConfigActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SidebarSettings"/>
+
+        <activity
+            android:name=".ui.sidebar.SidebarCustomizationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SidebarSettings"/>
+
+        <activity
+            android:name=".ui.sidebar.PinnedAppsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SidebarSettings"/>
+
+        <service android:name=".service.SidebarService"/>
+        <service android:name=".service.SidebarMonitorService"/>
+
+        <receiver
+            android:name=".receiver.BootReceiver"
+            android:exported="true" >
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".receiver.GameSpaceReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.gamespace.action.GAME_START" />
+                <action android:name="com.android.gamespace.action.GAME_STOP" />
+                <action android:name="com.android.gamespace.action.SHOW_SIDEBAR" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Seitenleiste</string>
+    <!--SettingsFragment-->
+    <string name="enable_sideline">Seitenleiste verwenden</string>
+    <string name="sidebar_label">Seitenleiste</string>
+    <string name="sidebar_summary">Schnellstart von Apps in einem schwebenden Fenster</string>
+    <string name="sidebar_app_setting_label">Angeheftete Apps</string>
+    <string name="sidebar_settings_description">Seitenleisten-Einstellungen öffnen</string>
+    <string name="sidebar_predicted_apps">App-Vorschläge anzeigen</string>
+    <string name="sidebar_predicted_apps_summary">Bis zu 6 vorgeschlagene Apps unter angepinnten Apps anzeigen</string>
+    <string name="sidebar_auto_enable_selected_apps">Seitenleiste für ausgewählte Apps automatisch aktivieren</string>
+    <string name="sidebar_auto_enable_selected_apps_summary">Seitenleiste automatisch anzeigen, wenn konfigurierte Apps gestartet werden</string>
+    <string name="sidebar_per_app_config">Apps konfigurieren</string>
+    <string name="sidebar_per_app_config_summary">Apps auswählen, die die Seitenleiste automatisch aktivieren sollen</string>
+    <!-- Sidebar customization -->
+    <string name="sidebar_customization_title">Seitenleistenanpassung</string>
+    <!-- Sections -->
+    <string name="sidebar_section_slider">Slider-Einstellungen</string>
+    <string name="sidebar_section_layout">Layout-Einstellungen</string>
+    <string name="sidebar_section_visual">Visuelle Effekte</string>
+    <string name="sidebar_section_miscellaneous">Miscellaneous</string>
+    <!-- Slider settings -->
+    <string name="sidebar_transparency_value">Slider transparency: %1$.2f</string>
+    <string name="sidebar_length_value">Slider length: %1$d</string>
+    <string name="sidebar_width_value">Slider width: %1$d</string>
+    <string name="sidebar_position_label">Slider position</string>
+    <string name="sidebar_left">Links</string>
+    <string name="sidebar_right">Rechts</string>
+    <!-- Layout settings -->
+    <plurals name="sidebar_columns_value">
+        <item quantity="one">%1$d Spalte</item>
+        <item quantity="other">%1$d Spalten</item>
+    </plurals>
+    <string name="sidebar_icon_size_value">Symbolgröße: %1$d dp</string>
+    <string name="sidebar_icon_padding_value">Symbolabstand: %1$d dp</string>
+    <string name="sidebar_icon_padding_summary">Freiraum um Symbole herum</string>
+    <string name="sidebar_column_spacing_value">Spaltenabstand: %1$d dp</string>
+    <string name="sidebar_column_spacing_summary">Abstand zwischen Spalten</string>
+    <string name="sidebar_corner_radius_value">Eckenradius: %1$d dp</string>
+    <string name="sidebar_bg_transparency_value">Hintergrundtransparenz: %1$.2f</string>
+    <string name="sidebar_reset_defaults">Auf Standardwerte zurücksetzen</string>
+    <!-- Visual effects -->
+    <string name="sidebar_drop_shadow_title">Schatteneffekt</string>
+    <string name="sidebar_drop_shadow_summary">Schatteneffekt in Seitenleiste</string>
+    <!-- Miscellaneous -->
+    <string name="sidebar_tap_to_open_title">Open drawer on tap</string>
+    <string name="sidebar_tap_to_open_summary">Open the sidebar drawer when the slider is tapped</string>
+    <string name="sidebar_swipe_to_open_title">Open drawer on swipe</string>
+    <string name="sidebar_swipe_to_open_summary">Open the sidebar drawer when the slider is swiped horizontally</string>
+    <string name="sidebar_hide_on_gamespace_title">Hide when GameSpace is active</string>
+    <string name="sidebar_hide_on_gamespace_summary">Automatically hide the sidebar slider when a game is running with GameSpace</string>
+</resources>
