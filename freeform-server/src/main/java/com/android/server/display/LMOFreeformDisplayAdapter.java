@@ -76,7 +76,7 @@ public class LMOFreeformDisplayAdapter extends DisplayAdapter {
             ensureDisplayListenerLocked();
             IBinder appToken = callback.asBinder();
             FreeformFlags flags = new FreeformFlags(secure, ownContentOnly, shouldShowSystemDecorations);
-	    IBinder displayToken = DisplayControl.createVirtualDisplay(name, flags.mSecure, false /* optimizeForPower */, UNIQUE_ID_PREFIX + name, Process.myUid(), refreshRate);
+	    IBinder displayToken = DisplayControl.createVirtualDisplay(name, flags.mSecure, false /* optimizeForPower */, UNIQUE_ID_PREFIX + name, Process.myUid(), true /* includeContentFromAllUids */, refreshRate);
             float activeRefreshRate = resolveActiveRefreshRate(refreshRate);
             FreeformDisplayDevice device = new FreeformDisplayDevice(displayToken, UNIQUE_ID_PREFIX + name, width, height, densityDpi,
                     activeRefreshRate, presentationDeadlineNanosFor(activeRefreshRate),
